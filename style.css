@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 80%;
+  /* keeps content in the center of the parent class - evenly distributes excess space before and after */
+  margin: auto;
+}
+
+/* hero section */
+.hero {
+  height: 90vh;
+  position: relative;
+}
+
+.hero video {
+  width: 100%;
+  height: 100%;
+
+  /* fits the video to available browser window space (elimates white space) */
+  object-fit: cover;
+}
+
+.hero > div {
+  /* position */
+  position: absolute;
+  top: 30vh;
+  left: 10vw;
+
+  background: rgba(128, 128, 128, 0.364);
+  width: 550px;
+  padding: 1rem;
+  border-radius: 10px;
+  color: wheat;
+  backdrop-filter: blur(5px);
+}
+
+.down {
+  font-size: 5rem;
+  color: orangered;
+
+  /* position */
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: rotate(90deg);
+
+  animation: goDown 1s infinite;
+}
+
+@keyframes goDown {
+  0% {
+    bottom: 60px;
+    left: 50%;
+  }
+  100% {
+    bottom: 10px;
+  }
+}
+
+/* navbar */
+nav {
+  background: black;
+  color: orange;
+
+  /* position */
+  position: sticky;
+  top: 0px;
+}
+
+nav > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 1.3rem;
+  padding: 1.5rem 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+}
+
+nav ul a {
+  text-decoration: none;
+}
+
+nav ul li {
+  list-style-type: none;
+  color: orange;
+}
+
+nav ul li:hover {
+  color: red;
+  transform: scale(1.3);
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+/* paragraph */
+
+/* image */
+[class^="img"] {
+  height: 60vh;
+
+  /* flex */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  background: rgba(0, 0, 0, 0.449);
+  color: white;
+  font-size: 2rem;
+}
+
+.img1 {
+  background: url(./assets/laptop.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.img2 {
+  background: url(./assets/programmer.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.img3 {
+  background: url(./assets/althardware.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.img4 {
+  background: url(./assets/anonymous.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+}
